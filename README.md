@@ -46,4 +46,15 @@ Just a vibecoder using **Kotlin** and **Jetpack Compose**, coding only in my fre
       <sub>Tiny CPU test tool</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="56">
+      <a href="https://github.com/Sanggi18/Video-Player">
+        <img src="https://raw.githubusercontent.com/Sanggi18/Video-Player/main/logo.webp" width="38" alt="SRVideo" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/Sanggi18/Video-Player"><b>SRVideo</b></a><br/>
+      <sub>Lightweight local video player</sub>
+    </td>
+  </tr>
 </table>
